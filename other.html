@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林楷筌 - 旅遊足跡</title>
+    <style>
+        /* 基礎排版與背景設定 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .page-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+
+        /* 卡片網格排版 */
+        .travel-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        /* 單一國家卡片 */
+        .country-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .country-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+        }
+
+        /* 卡片上方的圖片 */
+        .card-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* 卡片下方的文字區 */
+        .card-text-area {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .card-desc {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* 底部返回按鈕 */
+        .back-btn-box {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #5BA4E6;
+            padding: 12px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(91, 164, 230, 0.3);
+            transition: background-color 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background-color: #3498db;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="page-title">🌍 世界足跡</div>
+        <div class="page-subtitle">行萬里路，把世界的風景收進眼底</div>
+
+        <div class="travel-grid">
+            
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80" alt="日本" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇯🇵 日本</div>
+                    <div class="card-desc">傳統與現代的完美交織。從九州的自然絕景到都會的繁華街頭，每一次造訪都有新的感動與發現。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=600&q=80" alt="韓國" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇰🇷 韓國</div>
+                    <div class="card-desc">走進韓劇場景般的街頭，品嚐道地美食，感受充滿活力的流行文化與歷史宮闕的迷人碰撞。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://blog.tripbaa.com/wp-content/uploads/2019/04/hotelscombined%E6%B3%B0%E5%9C%8B%E8%91%97%E5%90%8D%E7%9A%84%E5%9C%B0%E6%A8%99-%E7%8E%89%E4%BD%9B%E5%AF%BALandmark-of-Bangkok-city-Temple-of-the-Emerald-Buddha-Bangkok@HC%E8%B3%BC%E8%B2%B7354574304.jpg" alt="泰國" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇹🇭 泰國</div>
+                    <div class="card-desc">陽光、沙灘與熱情的微笑。難忘大象漫步的自然風情，以及那酸辣開胃、層次豐富的泰式滋味。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://image.cdn-eztravel.com.tw/A8wU1Lyokn5O390HWuo__f8JDtWvqFzls_QkiLvkr3o/g:ce/aHR0cHM6Ly92YWNhdGlvbi5jZG4tZXp0cmF2ZWwuY29tLnR3L2ltZy9WRFIvU0dfNzM5Nzc5ODg2LmpwZw.jpg" alt="新加坡" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇸🇬 新加坡</div>
+                    <div class="card-desc">綠意盎然的城市花園。在超級樹下仰望，讚嘆這座小島國驚人的城市規劃與多元融合的文化。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198?w=600&q=80" alt="馬來西亞" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇲🇾 馬來西亞</div>
+                    <div class="card-desc">融合馬來、華人與印度風情的色彩國度。穿梭在歷史老街與雙峰塔間，品味最道地的南洋美食。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600&q=80" alt="中國" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇨🇳 中國</div>
+                    <div class="card-desc">壯麗的大山大水與深厚的歷史底蘊。無論是北京的皇城氣度，還是四川重慶的麻辣鮮香，都讓人回味無窮。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=600&q=80" alt="荷蘭" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇳🇱 荷蘭</div>
+                    <div class="card-desc">運河交織的鬱金香國度。騎著單車穿梭在風車與童話般的磚造建築間，享受悠閒的歐陸時光。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://i0.wp.com/bobotravel.tw/wp-content/uploads/2023/11/Belgium1.jpg?resize=1200%2C800&ssl=1" alt="比利時" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇧🇪 比利時</div>
+                    <div class="card-desc">瀰漫著巧克力與鬆餅香氣的中世紀古城。在布魯日的運河畔漫步，彷彿走入浪漫的古典畫作中。</div>
+                </div>
+            </div>
+
+            <div class="country-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="法國" class="card-img">
+                <div class="card-text-area">
+                    <div class="card-title">🇫🇷 法國</div>
+                    <div class="card-desc">浪漫的代名詞。從巴黎鐵塔的閃耀到街角咖啡館的慵懶，每一個瞬間都如電影般迷人。</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="back-btn-box">
+            <a href="11425612林楷筌.html" class="back-btn">⬅ 返回數位名片</a>
+        </div>
+    </div>
+
+</body>
+</html>

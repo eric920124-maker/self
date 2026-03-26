@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林楷筌 - 個人自傳</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+             background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80');
+            background-size: cover;
+            background-color: #f8fbff; /* 延續主網頁的清爽底色 */
+            color: #333;
+            line-height: 1.8;
+            padding: 40px 20px;
+        }
+
+        /* 自傳文章容器 */
+        .article-container {
+            background-color: #fff;
+            max-width: 750px;
+            margin: 0 auto;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 頂部封面圖 */
+        .cover-image {
+            width: 100%;
+            height: 250px;
+            background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .cover-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+        }
+
+        /* 內容區域 */
+        .content-area {
+            padding: 50px 60px;
+        }
+
+        .article-title {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .article-subtitle {
+            font-size: 1.1rem;
+            color: #5BA4E6; /* 旅行藍 */
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .section-heading {
+            font-size: 1.4rem;
+            color: #2c3e50;
+            margin: 35px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f4f8;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .paragraph {
+            color: #555;
+            font-size: 1.05rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* 亮點區塊 (引言) */
+        .highlight-quote {
+            background-color: #f0f7fd;
+            border-left: 5px solid #5BA4E6;
+            padding: 20px 25px;
+            margin: 30px 0;
+            font-size: 1.1rem;
+            color: #4a5568;
+            font-style: italic;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* 返回按鈕 */
+        .back-btn-container {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            background-color: #5BA4E6;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(91, 164, 230, 0.3);
+        }
+
+        .back-btn:hover {
+            background-color: #3498db;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(91, 164, 230, 0.4);
+        }
+
+        /* 手機版適應 */
+        @media (max-width: 600px) {
+            .content-area {
+                padding: 30px 20px;
+            }
+            .article-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="article-container">
+        <div class="cover-image">
+            <div class="cover-overlay"></div>
+        </div>
+
+        <div class="content-area">
+            <h1 class="article-title">我的生活故事</h1>
+            <p class="article-subtitle">簡單介紹我的興趣愛好。</p>
+
+            <div class="section-heading">關於我</div>
+            <p class="paragraph">
+                你好，我是林楷筌。今年 23 歲，目前在台中霧峰的朝陽科技大學攻讀資訊管理系碩士班。在學術領域中我目前是在研究互動科技相關的內容，嘗試將人機互動以更多元的形式呈現。
+            </p>
+            <p class="paragraph">
+                在課業之餘，我目前在旅行社兼職。這份工作不僅滿足了我對旅行的熱愛，更讓我學到很多管理以及文書處理的事務。
+            </p>
+
+            <div class="highlight-quote">
+                「興趣愛好:旅行、遊戲。」
+            </div>
+
+            <div class="section-heading">遊戲愛好者：魂類與解謎</div>
+            <p class="paragraph">
+                大學以後，由於是資管系的學生，身邊的朋友幾乎是電腦筆電的重度成癮者，自然也都會打電腦遊戲，而我也是在大學期間開始接觸電腦遊戲。
+            </p>
+            <p class="paragraph">
+                目前對魂類遊戲的劇情非常著迷，但我是標準的菜又愛玩，所以遊玩過程屬於痛病快樂著，而除了魂類遊戲以外，我也喜歡劇情項的解謎遊戲。
+            </p>
+
+            <div class="section-heading">旅行的意義</div>
+            <p class="paragraph">
+                我們家是小康家庭，很幸運我在國小的時候就有機會到國外去拓展視野。我覺得出國不只是到處拍照到處玩，更多的是與當地人的各種接觸，體驗它們的文化，甚至是日常的生活型態。
+            </p>
+            <p class="paragraph">
+                謝謝你點進我的自傳，希望我們未來有機會能在某個旅途的交會點相遇！
+            </p>
+
+            <div class="back-btn-container">
+                <a href="11425612林楷筌.html" class="back-btn">⬅ 返回數位名片</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

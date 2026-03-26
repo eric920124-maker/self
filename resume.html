@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林楷筌 - 個人履歷表</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-image: url('https://blog.104.com.tw/wp-content/uploads/2024/07/31202504/resume-template-768x432.png');
+            background-size: cover;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* 履歷表 A4 紙張本體 */
+        .resume-paper {
+            background-color: #fff;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* 紙張陰影 */
+            border-radius: 8px; /* 微微的圓角 */
+            border-top: 10px solid #5BA4E6; /* 頂部加入一點旅行藍色的點綴 */
+        }
+
+        /* 標題與聯絡資訊區 */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 5px;
+            color: #2c3e50;
+        }
+
+        .header h1 span {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            color: #7f8c8d;
+            font-weight: 400;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .contact-info p {
+            margin-bottom: 3px;
+        }
+
+        /* 區塊標題 */
+        .section-title {
+            font-size: 1.3rem;
+            color: #2c3e50;
+            border-left: 4px solid #5BA4E6;
+            padding-left: 10px;
+            margin: 30px 0 15px 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* 內容條目 */
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .item-date {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        .item-subtitle {
+            font-size: 0.95rem;
+            color: #5BA4E6;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .item-content ul {
+            padding-left: 20px;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .item-content li {
+            margin-bottom: 5px;
+        }
+
+        /* 技能標籤 */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background-color: #f1f5f9;
+            color: #475569;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* 返回按鈕 */
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 40px auto 0;
+            text-decoration: none;
+            color: #fff;
+            background-color: #5BA4E6;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(91, 164, 230, 0.3);
+        }
+
+        .back-btn:hover {
+            background-color: #3498db;
+            transform: translateY(-2px);
+        }
+
+        /* 手機版排版調整 */
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .contact-info {
+                text-align: left;
+                margin-top: 15px;
+            }
+            .resume-paper {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-paper">
+        
+        <div class="header">
+            <div>
+                <h1>林楷筌<span>Kai-Chuan Lin</span></h1>
+            </div>
+            <div class="contact-info">
+                <p>📍 台灣, 台中市</p>
+                <p>📧 kenlin920124@gmail.com</p>
+                <p>📱 0919-280-675</p>
+            </div>
+        </div>
+
+        <div class="section-title">關於我 (About Me)</div>
+        <div class="item">
+            <p style="color: #555; font-size: 0.95rem; text-align: justify;">
+                今年 23 歲，目前就讀於朝陽科技大學資訊管理系碩士班。擁有旅行社實務工作經驗，熱愛探索世界與體驗不同文化。除了旅遊企劃能力外，也對 3D 建模與邏輯謎題充滿熱忱。具備良好的邏輯分析能力與細心的工作態度，期許能將資訊管理專長與跨領域興趣結合，創造更多價值。
+            </p>
+        </div>
+
+        <div class="section-title">學歷 (Education)</div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">朝陽科技大學</span>
+                <span class="item-date">2021 - 至今</span>
+            </div>
+            <div class="item-subtitle">資訊管理系 碩士班</div>
+            <div class="item-content">
+                <ul>
+                    <li>主修資訊管理相關課程，培養系統分析與資料處理能力。</li>
+                    <li>結合科技與實務，探索創新應用。</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-title">工作經歷 (Experience)</div>
+        <div class="item">
+            <div class="item-header">
+                <span class="item-title">旅行社</span>
+                <span class="item-date">2025 - 至今</span>
+            </div>
+            <div class="item-subtitle">旅行社業務助理 / OP人員</div>
+            <div class="item-content">
+                <ul>
+                    <li>協助客戶辦理證件或提供旅遊行程相關諮詢。</li>
+                    <li>處理訂票、住宿安排等旅遊相關行政作業。</li>
+                    <li>管理旅行業科威系統，追蹤各團作業狀況。</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-title">專長與興趣 (Skills & Interests)</div>
+        <div class="item">
+            <div class="skills-container">
+                <span class="skill-tag">旅行社相關事務</span>
+                <span class="skill-tag">ZBrush 3D 建模</span>
+                <span class="skill-tag">短影音剪輯</span>
+                <span class="skill-tag">互動科技</span>
+                <span class="skill-tag">自助旅行規劃</span>
+            </div>
+        </div>
+
+    </div>
+
+    <a href="11425612林楷筌.html" class="back-btn">⬅ 返回數位名片</a>
+
+</body>
+</html>
